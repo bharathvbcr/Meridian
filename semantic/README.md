@@ -5,7 +5,7 @@ SQLite database) — authored so an LLM / AI data-agent can translate natural
 language into correct structured queries.
 
 This is deliberately **not** a semantic layer over the repository/codebase (that
-is what GitNexus provides). It models the *app's data*: saved zones, people, and
+is what DevMap provides). It models the *app's data*: saved zones, people, and
 planned tasks, plus the domain's compute functions.
 
 | File | What it holds |
